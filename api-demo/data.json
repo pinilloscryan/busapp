@@ -1,0 +1,54 @@
+{
+  "updatedAt": "2026-06-24T10:00:00+02:00",
+  "assignments": [
+    {
+      "date": "2026-06-22",
+      "driverId": "3434",
+      "sector": "Santiponce",
+      "plan": "4A",
+      "status": "plan",
+      "vehicle": "1118"
+    },
+    {
+      "date": "2026-06-22",
+      "driverId": "3190",
+      "sector": "Santiponce",
+      "plan": "4B",
+      "status": "plan",
+      "vehicle": "1150"
+    }
+  ],
+  "communications": [
+    {
+      "type": "lineas",
+      "line": "170",
+      "title": "Corte de acceso a Plaza de Armas",
+      "body": "La linea 170 realizara el desvio senalizado a partir de las 22:00.",
+      "status": "Activa",
+      "publishedAt": "2026-06-24T10:00:00+02:00"
+    },
+    {
+      "type": "comunicados",
+      "title": "Aparcamiento en zona de limpieza",
+      "body": "Todos los autobuses deberan aparcar en la zona de limpieza al finalizar el servicio.",
+      "status": "Activa",
+      "publishedAt": "2026-06-24T10:00:00+02:00"
+    }
+  ],
+  "plans": [
+    {
+      "sector": "Santiponce",
+      "code": "4A",
+      "schedule": "Manana",
+      "start": "05:30",
+      "end": "16:15"
+    },
+    {
+      "sector": "Santiponce",
+      "code": "4B",
+      "schedule": "Tarde",
+      "start": "14:30",
+      "end": "01:15"
+    }
+  ]
+}
